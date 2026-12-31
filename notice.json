@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0-beta.3",
-  "date": "2026-12-09",
+  "version": "0.1.0-beta.4",
+  "date": "2026-12-30",
   "notes": {
-    "en": "First friends beta build: the test ends on 26 Feb 2027, it can be paused from our side, and the Claude connector starts more reliably.",
-    "es": "Primera versión de la beta para amigos: la prueba termina el 26 de febrero de 2027, se puede pausar desde nuestro lado y el conector de Claude arranca de forma más fiable."
+    "en": "You can now set up your own company in your own folders and lock the hub with Windows Hello. We also fixed the faults you found, thank you! The Chat still gives practice replies: no AI is connected to it yet, so some texts may say AI by mistake.",
+    "es": "Ya puedes crear tu propia empresa en tus carpetas y bloquear la aplicación con Windows Hello. También hemos corregido los fallos que encontrasteis, gracias! El Chat todavía da respuestas de práctica: aún no hay ninguna IA conectada, así que algún texto puede decir IA por error."
   },
   "download": "https://drive.google.com/drive/folders/1JIIoUxN_H_bsF011SUFnt9DnchISUNpv",
   "stop": null
